@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emerging Reclaimed website</title>
+<meta name="claude:search" content="A one-page website for a personal growth and mentorship brand, on ivory with burgundy sections, a glowing phoenix and elegant italic serif type. Visitors tap the questions they recognise, turn old beliefs into new questions, explore five journey themes, check whether a 24-week mentorship fits, open intimacy and connection topics, read FAQs and request a discovery conversation. Also known as a coaching landing page or mentor website.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+ --bg:#F2EDE0;--card:#F8F5EE;--pearl:#F1E6D6;--blush:#EBCFC6;
+ --ink:#4A0712;--soft:#6B4A4E;--wine:#6E1129;--onwine:#F2EDE0;
+ --gold:#A8742F;--gold2:#E2AE55;--ember:#B3202A;--line:#E2D3BE;
+ --serif:'Cormorant Garamond',Garamond,Georgia,serif;
+ --sans:'Lato',system-ui,-apple-system,'Segoe UI',sans-serif;
+ --script:'Pinyon Script','Snell Roundhand',cursive}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.7 var(--sans);overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-style:italic;font-weight:400;line-height:1.06;margin:0;color:var(--ink)}
+h1{font-size:clamp(44px,6vw,78px)}
+h2{font-size:clamp(36px,4.6vw,58px)}
+h3{font-size:27px;line-height:1.15;font-weight:500}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(64px,8vw,116px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);position:relative;overflow:hidden}
+section+section:not(.wine):not(.desire){border-top:1px solid #E6DCCB}
+.in{max-width:1240px;margin:0 auto;position:relative;z-index:1}
+.narrow{max-width:820px}
+.lede{font:300 20px/1.55 var(--sans);color:var(--soft);max-width:58ch}
+.prose p{font:300 19px/1.6 var(--sans);color:var(--soft);margin-top:16px;max-width:62ch}
+.prose p.strong{color:var(--ink);font-weight:500}
+.kick{font-family:var(--script);font-size:38px;color:var(--gold);line-height:1;display:block;margin-bottom:10px}
+.label{font:400 13px var(--sans);letter-spacing:.22em;color:var(--gold);display:block;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px 32px;border-radius:999px;font:400 17px/1.3 var(--sans);letter-spacing:.06em;text-decoration:none;border:1.5px solid var(--wine);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.solid{background:var(--wine);color:var(--onwine)}
+.btn.solid:hover{transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(110,17,41,.6)}
+.btn.ghost{background:transparent;color:var(--wine);border-color:var(--gold)}
+.btn.ghost:hover{background:rgba(110,17,41,.06)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px}
+.star{display:flex;align-items:center;gap:12px;color:var(--gold);margin:24px 0}
+.star.c{justify-content:center}
+.star:before,.star:after{content:"";height:1px;width:72px;background:linear-gradient(90deg,transparent,currentColor)}
+.star:after{transform:scaleX(-1)}
+.star i{width:11px;height:11px;background:currentColor;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.dots{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.dots li{display:flex;gap:14px;font:300 19px/1.45 var(--sans);color:var(--soft)}
+.dots li:before{content:"";flex:none;width:10px;height:10px;margin-top:10px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.phx-deco{position:absolute;pointer-events:none;z-index:0;width:auto;max-width:none;mix-blend-mode:multiply}
+.phx-deco.dk{mix-blend-mode:screen}
+
+.emblem{display:block;height:170px;width:auto;margin:0 0 18px -10px}
+@media(max-width:600px){.emblem{height:110px}}
+.tlogo{display:block;height:170px;width:auto;margin:0 0 14px -8px}
+.wine.sky1{background:linear-gradient(90deg,rgba(74,7,18,.9) 0%,rgba(90,12,32,.72) 40%,rgba(110,17,41,.28) 72%,rgba(110,17,41,.12) 100%),url(assets/sunset-sky.webp) center 30%/cover no-repeat,#6E1129}
+.wine.sky2{background:linear-gradient(90deg,rgba(60,6,16,.88) 0%,rgba(74,7,18,.6) 45%,rgba(74,7,18,.3) 100%),url(assets/sunset-sky.webp) center 78%/cover no-repeat,#4A0712}
+.sky1 .belief{background:rgba(74,7,18,.45);backdrop-filter:blur(6px)}
+.sky2 form{background:rgba(60,6,16,.55);backdrop-filter:blur(8px)}
+@media(max-width:860px){.wine.sky1{background:linear-gradient(180deg,rgba(74,7,18,.88),rgba(90,12,32,.78)),url(assets/sunset-sky.webp) center 30%/cover no-repeat,#6E1129}.wine.sky2{background:linear-gradient(180deg,rgba(60,6,16,.86),rgba(74,7,18,.7)),url(assets/sunset-sky.webp) center 80%/cover no-repeat,#4A0712}}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(242,237,224,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:20px;min-height:72px;padding:0 max(5vw,16px);max-width:none}
+.logo{text-decoration:none;display:flex;flex-direction:column;align-items:center;line-height:1;flex:none}
+.logo b{font:500 22px var(--serif);letter-spacing:.16em;color:var(--ink);margin-right:-.16em}
+.logo span{font:30px var(--script);color:var(--gold);margin-top:-7px}
+nav{display:flex;gap:26px;margin-left:auto}
+nav a{text-decoration:none;font:300 17px var(--sans);color:var(--soft)}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:0 22px;font-size:14px}
+@media(max-width:980px){nav{display:none}header .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding-top:clamp(36px,5vw,70px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .copy{padding-bottom:clamp(44px,7vw,110px)}
+.stage{position:relative;height:clamp(440px,60vw,700px);margin:0;overflow:visible}
+.stage .halo{position:absolute;inset:-10% -30% -6% -12%;pointer-events:none;background:radial-gradient(38% 34% at 74% 30%,rgba(255,226,160,.85) 0%,rgba(242,190,110,.35) 45%,transparent 72%),radial-gradient(46% 42% at 52% 58%,rgba(235,207,198,.75) 0%,rgba(235,207,198,.3) 50%,transparent 75%),radial-gradient(60% 55% at 70% 45%,rgba(226,174,85,.18) 0%,transparent 70%);filter:blur(6px);animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.03)}}
+.hero{background:radial-gradient(70% 80% at 85% 40%,rgba(235,207,198,.35),transparent 70%),#F2EDE0}
+.stage .phx{position:absolute;right:-13%;top:-2%;height:80%;width:auto;max-width:none}
+.stage .tina{position:absolute;left:38%;bottom:0;transform:translateX(-58%);height:90%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 98%);mask-image:linear-gradient(180deg,#000 80%,transparent 98%)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:8px}.stage{height:min(120vw,560px)}.stage .phx{right:-18%}}
+.intro{text-align:center}
+.intro .prose p{margin-inline:auto}
+.intro .big{font:italic 400 clamp(28px,3.4vw,40px)/1.3 var(--serif);color:var(--ink);max-width:30ch;margin:0 auto}
+.intro .big em{color:var(--gold)}
+
+/* recognise */
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:40px}
+@media(max-width:820px){.head2{grid-template-columns:minmax(0,1fr)}}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:640px){.picks{grid-template-columns:minmax(0,1fr)}}
+.pick{font:300 20px/1.32 var(--sans);text-align:left;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:24px 24px 24px 60px;min-height:110px;cursor:pointer;position:relative;transition:border-color .2s,background .2s,transform .2s}
+.pick:before{content:"";position:absolute;left:24px;top:28px;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--gold)}
+.pick[aria-pressed=true]{border-color:var(--gold);background:#F5E5DE}
+.pick[aria-pressed=true]:before{background:var(--gold);box-shadow:inset 0 0 0 4px var(--card)}
+.pick:hover{transform:translateY(-2px)}
+.echo{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:24px 34px;border-radius:40px;background:var(--card);border:1px solid var(--line)}
+.echo p{font:300 21px/1.4 var(--sans);max-width:60ch}
+.after{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 48px}
+.after p{font:300 19px/1.55 var(--sans);color:var(--soft)}
+.after p.strong{color:var(--ink);font-size:25px}
+@media(max-width:820px){.after{grid-template-columns:minmax(0,1fr)}}
+
+/* burgundy */
+.wine{background:radial-gradient(80% 70% at 72% 28%,#7E1A33,#6E1129 55%,#5A0C20);color:#F2EDE0;--ink:#F2EDE0;--soft:#EBCFC6;--gold:#E2AE55;--line:rgba(242,237,224,.24);--card:rgba(242,237,224,.08);--wine:#F2EDE0;--onwine:#6E1129}
+.see{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+@media(max-width:860px){.see{grid-template-columns:minmax(0,1fr)}}
+.beliefs{display:grid;gap:12px}
+.belief{font:inherit;text-align:left;cursor:pointer;border-radius:30px;padding:22px 28px;min-height:88px;border:1px solid rgba(242,237,224,.3);background:rgba(242,237,224,.06);color:#F2EDE0;transition:background .25s,border-color .25s}
+.belief span{display:block;font:400 12px var(--sans);letter-spacing:.2em;color:#E2AE55;margin-bottom:6px}
+.belief b{display:block;font:italic 400 25px/1.3 var(--serif)}
+.belief[aria-pressed=true]{background:#F2EDE0;border-color:#F2EDE0}
+.belief[aria-pressed=true] b{color:#6E1129}
+.belief[aria-pressed=true] span{color:#A8742F}
+.hint{margin-top:14px;font:300 16px var(--sans);color:#EBCFC6}
+.pull{margin-top:28px;padding-left:22px;border-left:1.5px solid #E2AE55;font:italic 28px/1.3 var(--serif);color:#F2EDE0}
+
+/* pillars */
+.tabs{margin-top:44px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.tab{font:inherit;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:20px 22px;min-height:96px;color:var(--ink);transition:all .25s}
+.tab b{display:block;font:italic 500 23px/1.2 var(--serif)}
+.tab[aria-selected=true]{background:var(--wine);border-color:var(--wine)}
+.tab[aria-selected=true] b{color:var(--onwine)}
+@media(max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tabs{grid-template-columns:minmax(0,1fr)}}
+.pane{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:40px;padding:clamp(26px,4vw,46px)}
+.pane .num{font:italic 400 82px/1 var(--serif);color:var(--gold)}
+.pane h3{font-size:clamp(30px,3.4vw,40px)}
+.pane p{margin-top:10px;font:300 19px/1.55 var(--sans);color:var(--soft)}
+@media(max-width:600px){.pane{grid-template-columns:minmax(0,1fr)}.pane .num{font-size:56px}}
+.closing{margin-top:30px;text-align:center;font:italic 26px/1.4 var(--serif)}
+.closing em{color:var(--gold)}
+
+/* about */
+.about .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
+@media(max-width:860px){.about .in{grid-template-columns:minmax(0,1fr)}}
+.portrait{height:auto;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(90,12,29,.45);position:sticky;top:100px;background:var(--blush)}
+@media(max-width:860px){.portrait{position:static;max-width:min(100%,440px)}}
+.qs{margin:22px 0 6px;padding:22px 28px;border-radius:30px;background:var(--card);border:1px solid var(--line)}
+.qs p{font:italic 500 23px/1.45 var(--serif);color:var(--ink);margin:0}
+.qs p+p{margin-top:8px}
+.sig{display:block;width:210px;height:44px;margin-top:22px;background:var(--wine);-webkit-mask:url(assets/tina-signature.svg) left center/contain no-repeat;mask:url(assets/tina-signature.svg) left center/contain no-repeat}
+.sigline{display:block;font:300 16px var(--sans);color:var(--soft);margin-top:2px}
+
+/* emergence */
+.em .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+@media(max-width:820px){.em .top{grid-template-columns:minmax(0,1fr)}}
+.weeks{margin-top:40px;display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:4px}
+.weeks i{height:34px;border-radius:999px;background:linear-gradient(180deg,#E9D9C2,#E2D3BE)}
+.weeks i:nth-child(-n+8){background:linear-gradient(180deg,#E2AE55,#A8742F)}
+.weeks i:nth-child(n+9):nth-child(-n+16){background:linear-gradient(180deg,#C7655D,#B3202A)}
+.weeks i:nth-child(n+17){background:linear-gradient(180deg,#8a2340,#6E1129)}
+.wk{display:flex;justify-content:space-between;margin-top:10px;font:300 16px var(--sans);color:var(--soft)}
+.two{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:40px;padding:clamp(26px,4vw,44px)}
+.box h3{font-size:clamp(28px,3vw,36px)}
+.checks{display:grid;gap:10px;margin-top:20px}
+.check{font:300 18px/1.4 var(--sans);text-align:left;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:12px 20px 12px 54px;min-height:52px;cursor:pointer;position:relative}
+.check:before{content:"";position:absolute;left:18px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:6px;border:1.5px solid var(--gold)}
+.check[aria-pressed=true]{background:#F5E5DE;border-color:var(--gold)}
+.check[aria-pressed=true]:before{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 3px #F5E5DE}
+.fit{margin-top:18px;font:300 19px/1.45 var(--sans);color:var(--ink);min-height:62px}
+.fit em{color:var(--gold)}
+
+/* desire */
+.desire{background:linear-gradient(180deg,#EBCFC6 0%,#F1DCD5 45%,#F2EDE0 100%)}
+.desire .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+@media(max-width:860px){.desire .in{grid-template-columns:minmax(0,1fr)}}
+.dlogo{font:clamp(54px,7vw,84px)/1 var(--script);color:var(--wine)}
+.dlogo small{display:block;font:400 17px var(--sans);letter-spacing:.4em;color:var(--gold);margin-top:6px}
+details{border-bottom:1px solid rgba(110,17,41,.18)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font:italic 500 25px/1.3 var(--serif);position:relative;min-height:44px;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:20px;font:300 28px var(--sans);color:var(--gold);transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--soft);font:300 18px/1.55 var(--sans);max-width:62ch}
+.both{margin-top:28px;font:italic 26px/1.35 var(--serif);color:var(--ink)}
+
+/* begin */
+.steps3{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:800px){.steps3{grid-template-columns:minmax(0,1fr)}}
+.steps3 div{background:var(--card);border-radius:32px;padding:32px;border:1px solid var(--line)}
+.steps3 em{font:italic 400 48px/1 var(--serif);color:var(--gold)}
+.steps3 h3{margin-top:10px;font-size:30px}
+.steps3 p{margin-top:10px;color:var(--soft);font:300 18px/1.5 var(--sans)}
+.promise{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;padding:24px 34px;border-radius:40px;border:1px solid rgba(168,116,47,.55)}
+.promise p{font:300 21px/1.35 var(--sans);max-width:60ch}
+
+/* faq */
+.faq .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,5vw,80px)}
+@media(max-width:860px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+.faq details{border-bottom-color:var(--line)}
+
+/* final */
+.final .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+@media(max-width:860px){.final .in{grid-template-columns:minmax(0,1fr)}}
+.final .prose p{color:#EBCFC6}
+.final .allowed{margin-top:22px;font:italic 500 26px/1.4 var(--serif);color:#F2EDE0}
+form{background:rgba(242,237,224,.08);border:1px solid rgba(242,237,224,.28);border-radius:40px;padding:clamp(24px,4vw,42px);display:grid;gap:16px}
+form h3{font-size:30px}
+label{display:grid;gap:6px;font:300 16px var(--sans);color:#F2EDE0}
+input,textarea,select{font:16px var(--sans);color:#F2EDE0;background:rgba(0,0,0,.14);border:1px solid rgba(242,237,224,.3);border-radius:999px;padding:13px 20px;min-height:50px;width:100%}
+select option{color:#4A0712;background:#F2EDE0}
+textarea{min-height:96px;resize:vertical;border-radius:24px}
+input::placeholder,textarea::placeholder{color:#c9a9a6}
+form .btn{width:100%;background:#F2EDE0;color:#6E1129;border-color:#F2EDE0}
+form small{font-size:13px;color:#EBCFC6}
+.thanks{display:none;font:300 20px/1.4 var(--sans);color:#F2EDE0}
+
+footer{background:var(--bg);border-top:1px solid var(--line)}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px 48px;align-items:start}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+footer .tag{font:300 19px/1.45 var(--sans);color:var(--soft);margin-top:14px;max-width:34ch}
+footer .who{font:300 16px var(--sans);color:var(--ink);margin-top:8px}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 24px;font:300 17px var(--sans);justify-content:flex-end}
+@media(max-width:760px){footer .links{justify-content:flex-start}}
+footer .links a,footer .legal a{text-decoration:none;color:var(--soft);min-height:44px;display:inline-flex;align-items:center}
+footer .links a:hover{color:var(--ink)}
+footer .legal{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--soft)}
+footer .legal div{display:flex;gap:20px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="logo" href="#top" aria-label="Emerging Reclaimed home"><b>EMERGING</b><span>Reclaimed</span></a>
+  <nav aria-label="Main"><a href="#about">About Tina</a><a href="#emergence">Emergence</a><a href="#desire">Desire Reclaimed</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+  <a class="btn solid" href="#contact">Book a conversation</a>
+ </div>
+</header>
+
+<main id="top">
+
+<section class="band hero" aria-labelledby="h-hero">
+ <div class="in">
+  <div class="copy">
+   <span class="label">EMERGING RECLAIMED</span>
+   <h1 id="h-hero">A journey back to yourself, and toward the life <em>you truly want.</em></h1>
+   <div class="star"><i></i></div>
+   <p class="lede">You are more than the roles you play and the stories you've come to believe about yourself.</p>
+   <div class="cta"><a class="btn solid" href="#contact">Book a complimentary conversation</a></div>
+  </div>
+  <figure class="stage">
+   <div class="halo" aria-hidden="true"></div>
+   <img class="phx" src="assets/phoenix-mark.webp" alt="" aria-hidden="true" width="800" height="855">
+   <img class="tina" src="assets/tina-hero.webp" alt="Tina Shahan in a burgundy suit, smiling warmly">
+  </figure>
+ </div>
+</section>
+
+<section class="band intro" aria-label="Introduction">
+ <div class="in narrow">
+  <p class="big">There's more to life than getting through the day. <em>More connection. More joy. More of you.</em></p>
+  <div class="star c"><i></i></div>
+  <div class="prose"><p class="strong">You can begin again, with greater awareness, intention, and a deeper connection to yourself.</p></div>
+ </div>
+</section>
+
+<section class="band" id="recognize" aria-labelledby="h-rec">
+ <div class="in">
+  <div class="head2">
+   <div><span class="kick">You may recognize yourself in this</span><h2 id="h-rec">From the outside, everything might look <em>fine.</em></h2></div>
+   <div class="prose"><p style="margin:0">But privately, you might be asking yourself…</p></div>
+  </div>
+  <div class="picks" id="picks"></div>
+  <div class="echo" aria-live="polite"><p id="echo">Tap any question you've quietly asked yourself.</p></div>
+ </div>
+</section>
+
+<section class="band wine sky1" aria-labelledby="h-see">
+ <div class="in see">
+  <div>
+   <img class="emblem" src="assets/phoenix-mark.webp" alt="" aria-hidden="true" width="800" height="855">
+   <span class="kick">A different lens</span>
+   <h2 id="h-see">What if you could see yourself <em>differently?</em></h2>
+   <div class="prose"><p>The way you see yourself shapes your choices, your relationships, and the way you experience life.</p></div>
+   <p class="pull">It's not about rejecting who you've been. It's about discovering who you can become.</p>
+  </div>
+  <div>
+   <div class="beliefs" id="beliefs"></div>
+   <p class="hint">Tap a belief to question it.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="welcome" aria-labelledby="h-wel">
+ <div class="in">
+  <div class="head2">
+   <div><span class="kick">Welcome to Emerging Reclaimed</span><h2 id="h-wel">A space for self-discovery and <em>meaningful transformation.</em></h2></div>
+   <div class="prose"><p style="margin:0">Tina Shahan's body of work for people ready to reconnect with themselves and live with intention.</p></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="The journey invites you to" id="tabs"></div>
+  <div class="pane" role="tabpanel" aria-live="polite"><span class="num" id="pNum"></span><div><h3 id="pTitle"></h3><p id="pText"></p></div></div>
+ </div>
+</section>
+
+<section class="band about" id="about" aria-labelledby="h-t">
+ <div class="in">
+  <img class="portrait" src="assets/tina-portrait.webp" alt="Portrait of Tina Shahan seated, in a burgundy suit" width="1080" height="1350">
+  <div>
+   <img class="tlogo" src="assets/logo-tina.webp" alt="Tina Shahan logo" width="1200" height="810">
+   <span class="kick">Meet Tina Shahan</span>
+   <h2 id="h-t">Your journey is yours. I'm here to help you explore <em>what's possible.</em></h2>
+   <div class="prose">
+    <p>In 2019, after the sudden loss of my husband, I found myself navigating grief and a life I never expected. Somewhere along the way, I became disconnected from myself.</p>
+    <p>Eventually, I began asking different questions:</p>
+   </div>
+   <div class="qs"><p>What if my past didn't have to define my future?</p><p>What if I could allow myself to want more from life?</p></div>
+   <div class="prose">
+    <p class="strong">Reclaiming yourself isn't about forgetting what you've been through. It's about no longer letting your past decide what comes next.</p>
+    <p>Today, as an Emergence Mentor, I guide and support you as you discover your own possibilities.</p>
+   </div>
+   <span class="sig" aria-hidden="true"></span><span class="sigline">Tina Shahan · Emergence Mentor</span>
+   <div class="cta"><a class="btn solid" href="#contact">Connect with Tina</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="band em" id="emergence" aria-labelledby="h-em">
+ <div class="in">
+  <div class="top">
+   <div><span class="kick">The Emergence journey</span><h2 id="h-em">A 24-week mentorship for <em>meaningful personal change.</em></h2></div>
+   <div class="prose"><p style="margin:0">24 guided lessons to deepen your self-awareness, question old beliefs, and turn awareness into intentional action.</p></div>
+  </div>
+  <div class="weeks" aria-hidden="true" id="weeks"></div>
+  <div class="wk"><span>Lesson 1</span><span>24 guided lessons</span><span>Lesson 24</span></div>
+  <div class="two">
+   <div class="box">
+    <h3>You'll explore</h3>
+    <ul class="dots">
+     <li>How your beliefs shape the way you see yourself.</li>
+     <li>The patterns limiting your sense of possibility.</li>
+     <li>What you genuinely desire for your life.</li>
+     <li>How to turn awareness into intentional action.</li>
+    </ul>
+   </div>
+   <div class="box">
+    <h3>Is Emergence for you?</h3>
+    <p class="fit" style="min-height:0;color:var(--soft);margin-top:10px">Tap the ones that feel true.</p>
+    <div class="checks" id="checks"></div>
+    <p class="fit" id="fit" aria-live="polite">You don't need everything figured out. <em>Just be open to what could be different.</em></p>
+    <a class="btn solid" href="#contact" style="width:100%;margin-top:8px">Book a complimentary conversation</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band desire" id="desire" aria-labelledby="h-d">
+ <div class="in">
+  <div>
+   <img class="emblem" src="assets/phoenix-mark.webp" alt="" aria-hidden="true" width="800" height="855">
+   <p class="dlogo" aria-hidden="true">Desire<small>RECLAIMED</small></p>
+   <h2 id="h-d" style="margin-top:28px">The connection you desire begins <em>with yourself.</em></h2>
+   <div class="prose"><p>The intimacy and connection pillar of Emerging Reclaimed: a space for deeper conversations about self-connection, relationships, and desire.</p></div>
+  </div>
+  <div>
+   <div id="themes"></div>
+   <p class="both">You don't have to choose between the life you've built and the intimacy you desire. <em style="color:var(--gold)">You can make space for both.</em></p>
+   <div class="cta"><a class="btn solid" href="#contact">Explore Desire Reclaimed</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="begin" aria-labelledby="h-b">
+ <div class="in">
+  <div class="head2">
+   <div><span class="kick">How to begin</span><h2 id="h-b">You don't have to figure everything out <em>alone.</em></h2></div>
+   <div class="prose"><p style="margin:0">It starts with a complimentary, private conversation. <strong>Come as you are.</strong></p></div>
+  </div>
+  <div class="steps3">
+   <div><em>01</em><h3>Schedule</h3><p>Choose a time that suits you.</p></div>
+   <div><em>02</em><h3>Share where you are</h3><p>Talk about what you'd like to change.</p></div>
+   <div><em>03</em><h3>Explore your next step</h3><p>See if Emergence is the right fit.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band faq" id="faq" aria-labelledby="h-f">
+ <div class="in">
+  <div><span class="kick">Honest answers</span><h2 id="h-f">A few questions <em>you may have.</em></h2></div>
+  <div id="faqs"></div>
+ </div>
+</section>
+
+<section class="band wine final sky2" id="contact" aria-labelledby="h-c">
+ <div class="in">
+  <div>
+   <img class="emblem" src="assets/phoenix-mark.webp" alt="" aria-hidden="true" width="800" height="855">
+   <span class="kick">Your next chapter</span>
+   <h2 id="h-c">Your next chapter can begin with <em>one conversation.</em></h2>
+   <p class="allowed">You are allowed to grow. You are allowed to want more.</p>
+   <span class="sig" aria-hidden="true" style="background:#F2EDE0"></span><span class="sigline" style="color:#EBCFC6">Tina Shahan | Emergence Mentor</span>
+  </div>
+  <form id="form" novalidate>
+   <h3>Book your complimentary conversation</h3>
+   <label for="fName">First name<input id="fName" name="fname" autocomplete="given-name" required placeholder="e.g. Sarah"></label>
+   <label for="fEmail">Email<input id="fEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+   <label for="fWhat">I'm interested in<select id="fWhat" name="interest"><option>A discovery conversation</option><option>The Emergence journey</option><option>Desire Reclaimed</option><option>I'm not sure yet</option></select></label>
+   <button class="btn" type="submit">Connect with Tina</button>
+   <small>Preview: this form isn't connected yet, so nothing is sent.</small>
+   <p class="thanks" id="thanks"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:52px 28px">
+ <div class="in">
+  <div>
+   <a class="logo" href="#top" aria-label="Back to top" style="align-items:flex-start"><b>EMERGING</b><span style="margin-left:18px">Reclaimed</span></a>
+   <p class="tag">Remember who you are. Reconnect with what matters. Move forward with intention.</p>
+   <img class="tlogo" src="assets/logo-tina.webp" alt="Tina Shahan logo" width="1200" height="810" style="height:124px;margin:18px 0 4px">
+   <p class="who">Tina Shahan | Emergence Mentor</p>
+  </div>
+  <nav class="links" aria-label="Footer"><a href="#top">Home</a><a href="#about">About Tina</a><a href="#emergence">Emergence</a><a href="#desire">Desire Reclaimed</a><a href="#top">Insights</a><a href="#contact">Contact</a></nav>
+  <div class="legal"><span>© Emerging Reclaimed. All rights reserved.</span><div><a href="#top">Privacy Policy</a><a href="#top">Terms &amp; Conditions</a></div></div>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+
+const Q=["Is this really the life I want, or just the life I'm used to?","Why do I keep repeating the same patterns?","When did I stop making space for my own dreams?","What happened to the person I wanted to become?"];
+$('picks').innerHTML=Q.map((t,i)=>`<button type="button" class="pick" aria-pressed="false" data-i="${i}">${t}</button>`).join('');
+const E=["Tap any question you've quietly asked yourself.","That awareness can be the beginning of something meaningful.","You're not alone in asking these. Noticing them is where change begins.","You may be ready for something different.","You are allowed to explore what is possible."];
+$('picks').addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));const n=document.querySelectorAll('.pick[aria-pressed=true]').length;$('echo').textContent=E[Math.min(n,4)]});
+
+const B=[["That it's too late.","What if this season is where something new begins?"],["That you have to keep everyone else happy.","What if your happiness matters, too?"],["That the life you desire is out of reach.","What if it's closer than it feels?"]];
+$('beliefs').innerHTML=B.map(([a],i)=>`<button type="button" class="belief" aria-pressed="false" data-i="${i}"><span>OLD BELIEF</span><b>${a}</b></button>`).join('');
+$('beliefs').addEventListener('click',e=>{const b=e.target.closest('.belief');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));const [a,q]=B[+b.dataset.i];b.querySelector('span').textContent=on?'WHAT IF':'OLD BELIEF';b.querySelector('b').textContent=on?q:a});
+
+const P=[["Reconnect with yourself","Rediscover what matters to you beyond your roles and responsibilities."],["Question old beliefs","Notice the stories that shape what you believe is possible."],["Shift your self-concept","See yourself through a lens that makes room for confidence."],["Take inspired action","Move from knowing you want change to making it."],["Create deeper connection","Let your relationship with yourself deepen how you love and connect."]];
+$('tabs').innerHTML=P.map(([t],i)=>`<button type="button" class="tab" role="tab" aria-selected="false" data-i="${i}"><b>${t}</b></button>`).join('');
+const setP=i=>{$('pNum').textContent=['I','II','III','IV','V'][i];$('pTitle').textContent=P[i][0];$('pText').textContent=P[i][1];document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)))};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)setP(+b.dataset.i)});setP(0);
+
+$('weeks').innerHTML=Array.from({length:24},()=>'<i></i>').join('');
+
+const C=["You feel ready for a new chapter but aren't sure where to begin.","You recognize patterns you no longer want to repeat.","You want a stronger relationship with yourself.","You're open to growth and willing to take part."];
+$('checks').innerHTML=C.map((t,i)=>`<button type="button" class="check" aria-pressed="false" data-i="${i}">${t}</button>`).join('');
+const fitDefault=$('fit').innerHTML;
+$('checks').addEventListener('click',e=>{const b=e.target.closest('.check');if(!b)return;b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));const n=document.querySelectorAll('.check[aria-pressed=true]').length;
+ $('fit').innerHTML=n===0?fitDefault:n<2?`${n} of 4 feel true. <em>That's a beginning, and a conversation can help you see more clearly.</em>`:`${n} of 4 feel true. <em>Emergence may be a meaningful next step for you.</em>`});
+
+const D=[["Self-intimacy and body confidence","Reconnecting with your body and your sense of self."],["Emotional and physical connection","Making space for closeness and affection."],["Desire, pleasure, and sexual wellness","Exploring intimacy with awareness and openness."],["Intimacy through life's transitions","How each season of life changes connection."],["Conscious relationships","The choices and communication that help love last."]];
+$('themes').innerHTML=D.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const F=[["Is Emergence only for women?","No. Emerging Reclaimed welcomes men and women ready for meaningful change."],["Do I need to be going through a major transition?","No. What matters is your openness to change, whatever season you're in."],["What's the difference between Emerging Reclaimed and Emergence?","Emerging Reclaimed is Tina's brand and body of work. Emergence is the 24-week mentorship journey offered within it."],["What happens in the discovery conversation?","A complimentary, private chat with Tina to share where you are, ask questions, and see if Emergence is a good fit."],["How much does Emergence cost?","The investment is discussed privately during your discovery conversation."]];
+$('faqs').innerHTML=F.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+$('form').addEventListener('submit',e=>{e.preventDefault();const n=$('fName').value.trim(),m=$('fEmail').value.trim();const t=$('thanks');t.style.display='block';if(!n||!/.+@.+\..+/.test(m)){t.textContent='Please add your first name and a valid email.';return}t.textContent=`Thank you, ${n}. This is a preview, so nothing was sent yet.`;e.target.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
