@@ -292,6 +292,40 @@ footer .legal div{display:flex;gap:20px}
 @media(min-width:700px) and (max-width:860px){.see{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}}
 /* decorative emblems a touch smaller on phones */
 @media(max-width:600px){.emblem{height:92px}}
+
+/* ===== Hero fills exactly one screen ===== */
+@media (max-width:640px) and (max-height:600px){main .hero h1{font-size:28px}main .hero .lede{font-size:15px}}
+:root{--hdr:73px}
+main .band.hero{min-height:calc(100svh - var(--hdr));padding-top:clamp(16px,4svh,56px);padding-bottom:0;display:flex;flex-direction:column}
+main .hero .in{flex:1;width:100%;align-items:stretch}
+main .hero .copy{align-self:center;padding-bottom:clamp(24px,5svh,72px)}
+main .hero .stage{height:auto;min-height:clamp(380px,calc(100svh - var(--hdr) - clamp(16px,4svh,56px)),1100px);align-self:end}
+main .hero .stage .tina{height:92%}
+main .hero .stage .phx{height:78%}
+/* portrait phones and tablets: text on top, photo fills the rest of the screen */
+@media (max-width:1100px) and (orientation:portrait){
+ main .hero .in{display:flex;flex-direction:column;gap:clamp(8px,2svh,20px)}
+ main .hero .copy{align-self:stretch;padding-bottom:0}
+ main .hero .stage{flex:1 1 auto;min-height:300px;width:100%;align-self:stretch}
+ main .hero .stage .tina{left:50%;transform:translateX(-50%);height:100%}
+ main .hero .stage .phx{right:auto;left:52%;top:2%;height:74%}
+ main .hero .stage .halo{inset:-4% -12% 0 -12%}
+}
+@media (max-width:640px){
+ :root{--hdr:61px}
+ header .in{min-height:60px}
+ main .hero .label,main .hero .star{display:none}
+ main .hero h1{font-size:clamp(30px,8.6vw,40px)}
+ main .hero .lede{font-size:17px;margin-top:12px}
+ main .hero .cta{margin-top:18px}
+ main .hero .cta .btn{width:100%}
+ main .hero .stage{min-height:min(280px,40svh)}
+ main .hero .stage .phx{left:50%;height:70%}
+}
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait){
+ main .hero h1{font-size:clamp(40px,6.4vw,58px)}
+ main .hero .copy{max-width:640px}
+}
 </style>
 </head>
 <body>
