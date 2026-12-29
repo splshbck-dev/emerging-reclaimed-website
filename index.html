@@ -86,7 +86,7 @@ header .btn{min-height:44px;padding:0 22px;font-size:14px}
 .hero{background:radial-gradient(70% 80% at 85% 40%,rgba(235,207,198,.35),transparent 70%),#F2EDE0}
 .stage .phx{position:absolute;right:-13%;top:-2%;height:80%;width:auto;max-width:none}
 .stage .tina{position:absolute;left:38%;bottom:0;transform:translateX(-58%);height:90%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 98%);mask-image:linear-gradient(180deg,#000 80%,transparent 98%)}
-@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:8px}.stage{height:min(120vw,560px)}.stage .phx{right:-18%}}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:8px}.stage{height:min(120vw,560px)}.stage .phx{right:-18%}}
 .intro{text-align:center}
 .intro .prose p{margin-inline:auto}
 .intro .big{font:italic 400 clamp(28px,3.4vw,40px)/1.3 var(--serif);color:var(--ink);max-width:30ch;margin:0 auto}
@@ -227,205 +227,6 @@ footer .links a,footer .legal a{text-decoration:none;color:var(--soft);min-heigh
 footer .links a:hover{color:var(--ink)}
 footer .legal{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--soft)}
 footer .legal div{display:flex;gap:20px}
-
-/* ===== Fit each section to one screen ===== */
-:root{--hd:72px;--pad:clamp(22px,6svh,84px)}
-.band{padding-block:var(--pad)}
-h1{font-size:clamp(32px,min(6vw,8.2svh),76px)}
-h2{font-size:clamp(27px,min(4.3vw,5.6svh),54px)}
-.kick{font-size:clamp(24px,4.2svh,36px);margin-bottom:4px}
-.prose p,.lede,.pane p,.dots li,details p,.steps3 p{font-size:clamp(15px,2.15svh,19px);line-height:1.55}
-.prose p{margin-top:clamp(8px,1.6svh,16px)}
-.head2{margin-bottom:clamp(16px,3.2svh,40px)}
-.cta{margin-top:clamp(14px,3svh,32px)}
-.star{margin:clamp(10px,2.4svh,24px) 0}
-.btn{min-height:48px;font-size:16px}
-/* hero */
-.hero{padding-top:clamp(12px,3svh,48px)}
-.hero .copy{padding-bottom:clamp(24px,8svh,110px)}
-.stage{height:min(700px,calc(100svh - var(--hd) - clamp(12px,3svh,48px) - 4px))}
-/* recognise */
-.pick{font-size:clamp(15px,2.2svh,19px);padding:clamp(14px,2.4svh,22px) 22px clamp(14px,2.4svh,22px) 56px;min-height:0}
-.pick:before{top:50%;margin-top:-10px}
-.echo{margin-top:clamp(12px,2.4svh,24px);padding:clamp(12px,2svh,20px) 28px}
-.echo p{font-size:clamp(15px,2.2svh,20px)}
-/* lens */
-.pull{margin-top:clamp(14px,2.6svh,28px);font-size:clamp(20px,3.2svh,28px)}
-.belief{padding:clamp(12px,2svh,20px) 24px;min-height:0}
-.belief b{font-size:clamp(19px,2.9svh,25px)}
-/* welcome */
-.tabs{margin-top:0}
-.tab{min-height:0;padding:clamp(12px,2svh,20px) 20px}
-.pane{padding:clamp(18px,3.4svh,40px) clamp(20px,3vw,40px)}
-.pane .num{font-size:clamp(48px,8svh,80px)}
-.pane h3{font-size:clamp(24px,3.6svh,38px)}
-/* about */
-.about .in{align-items:center}
-.portrait{position:static;max-height:calc(100svh - var(--hd) - 2*var(--pad) - 6px);width:auto;max-width:100%;margin-inline:auto;object-fit:cover}
-.tlogo{height:clamp(56px,11svh,120px);margin-bottom:6px}
-.qs{margin:clamp(10px,2svh,20px) 0 4px;padding:clamp(12px,2svh,20px) 24px}
-.qs p{font-size:clamp(18px,2.7svh,23px)}
-.about .sig{margin-top:clamp(8px,2svh,20px)}
-/* emergence */
-.em .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
-.em .top{display:block}
-.em .top .prose p{margin-top:12px}
-.weeks{margin-top:clamp(14px,3svh,32px);gap:3px}
-.weeks i{height:clamp(14px,2.6svh,26px)}
-.two{display:contents}
-.box{padding:clamp(18px,3svh,32px) clamp(20px,2.4vw,32px);border-radius:32px}
-.box h3{font-size:clamp(24px,3.6svh,32px)}
-.dots{margin-top:14px;gap:8px}
-.checks{margin-top:12px;gap:8px}
-.check{font-size:clamp(14px,2svh,16px);min-height:44px;padding:8px 16px 8px 48px}
-.fit{min-height:0;font-size:clamp(15px,2.1svh,18px);margin-top:12px}
-/* desire */
-.dlogo{font-size:clamp(46px,8svh,80px)}
-.desire h2{margin-top:clamp(10px,2.4svh,28px)!important}
-summary{padding:clamp(10px,1.9svh,20px) 40px clamp(10px,1.9svh,20px) 0;font-size:clamp(19px,2.9svh,25px)}
-summary:after{top:50%;transform:translateY(-50%)}
-details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
-details p{padding-bottom:clamp(10px,2svh,20px)}
-.both{margin-top:clamp(12px,2.6svh,28px);font-size:clamp(20px,3svh,26px)}
-/* begin */
-.steps3{margin-top:0}
-.steps3 div{padding:clamp(18px,3.4svh,32px)}
-.steps3 em{font-size:clamp(34px,5.4svh,48px)}
-.steps3 h3{font-size:clamp(23px,3.4svh,30px)}
-/* contact */
-.final .allowed{font-size:clamp(20px,3svh,26px);margin-top:clamp(10px,2svh,22px)}
-form{gap:clamp(8px,1.6svh,16px);padding:clamp(18px,3.4svh,40px)}
-form h3{font-size:clamp(24px,3.6svh,30px)}
-input,select{min-height:44px;padding:10px 18px}
-/* decorative extras hide on short screens */
-.emblem{height:clamp(70px,14svh,160px)}
-@media (max-height:760px){.emblem,.about .sig{display:none}}
-
-/* tablets */
-@media (max-width:1100px){
- .em .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .em .top{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;align-items:end}
- .em .weeks,.em .wk{grid-column:1/-1}
-}
-@media (max-width:860px) and (min-width:641px){
- .about .in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
- .desire .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .faq .in{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}
- .see{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .final .in{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
- .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
-
-/* phones */
-@media (max-width:640px){
- :root{--hd:60px;--pad:clamp(22px,4.4svh,40px)}
- header .in{min-height:60px}
- .logo b{font-size:18px}.logo span{font-size:24px}
- header .btn{min-height:40px;padding:0 16px;font-size:13px}
- h1{font-size:clamp(30px,9vw,40px)}
- h2{font-size:clamp(26px,7.6vw,34px)}
- .kick{font-size:clamp(22px,6.4vw,28px)}
- .prose p,.lede,.pane p,.dots li,details p,.steps3 p{font-size:15px}
- .label{margin-bottom:8px;font-size:11px}
- .hero .copy{padding-bottom:0}
- .hero .lede{font-size:16px}
- .stage{height:clamp(260px,calc(100svh - var(--hd) - 330px),440px)}
- .stage .phx{right:-10%;height:82%}
- .stage .tina{left:42%}
- .intro .big{font-size:26px}
- .picks{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
- .pick{font-size:14px;line-height:1.35;padding:12px 12px 12px 38px;border-radius:22px}
- .pick:before{left:12px;width:16px;height:16px;margin-top:-8px}
- .echo{padding:12px 18px;border-radius:24px}.echo p{font-size:14px}
- .emblem,.about .sig,.tlogo,.final .sig,.final .sigline{display:none}
- .see{gap:18px}
- .pull{font-size:19px}
- .belief{padding:10px 18px;border-radius:22px}.belief b{font-size:18px}.belief span{font-size:10px;margin-bottom:2px}
- .tabs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding-bottom:4px;scrollbar-width:none}
- .tabs::-webkit-scrollbar{display:none}
- .tab{flex:none;scroll-snap-align:start;border-radius:999px;padding:10px 16px}
- .tab b{font-size:17px;white-space:nowrap}
- .pane{grid-template-columns:auto minmax(0,1fr);gap:14px;padding:16px 18px;border-radius:26px}
- .pane .num{font-size:40px}.pane h3{font-size:22px}
- .about .in{display:block}
- .portrait{float:right;width:36%;max-height:none;margin:4px 0 8px 14px;border-radius:999px 999px 18px 18px}
- .about h2{font-size:26px}
- .qs{clear:both;padding:10px 16px;border-radius:20px}.qs p{font-size:17px}
- .em .in{display:block}
- .em .top{display:block}
- .weeks{margin-top:14px;gap:2px}.weeks i{height:12px}
- .wk{font-size:12px;margin-top:4px}
- .two{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:16px calc(-1*max(5vw,16px)) 0;padding:0 max(5vw,16px) 6px;scrollbar-width:none}
- .two::-webkit-scrollbar{display:none}
- .box{flex:0 0 86%;scroll-snap-align:center;padding:16px 18px;border-radius:24px}
- .box h3{font-size:22px}
- .check{font-size:13.5px;min-height:40px;padding:6px 12px 6px 40px}
- .check:before{left:14px;width:16px;height:16px;margin-top:-8px}
- .fit{font-size:14px}
- .swipe{display:block!important}
- .dlogo{font-size:44px}.dlogo small{font-size:12px}
- summary{font-size:18px;padding:10px 32px 10px 0}
- .both{font-size:18px}
- .desire .in,.faq .in{gap:10px}
- .steps3{gap:8px}
- .steps3 div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center;padding:12px 16px;border-radius:20px}
- .steps3 em{grid-row:span 2;font-size:30px}
- .steps3 h3{margin:0;font-size:20px}.steps3 p{margin:0;font-size:14px}
- .final .in{gap:16px}
- .final .allowed{font-size:18px}
- form{padding:16px 18px;gap:8px;border-radius:24px}
- form h3{font-size:22px}
- label{font-size:14px;gap:4px}
- input,select{min-height:42px;padding:8px 16px}
-}
-
-.band.hero{padding-bottom:0}
-.about .sig{display:none!important}
-.tlogo{height:clamp(48px,8svh,80px)}
-@media (max-height:860px){.tlogo{display:none}}
-.em .top{grid-column:1;grid-row:1}.em .weeks{grid-column:1;grid-row:2}.em .wk{grid-column:1;grid-row:3}
-.em .box:first-child{grid-column:2;grid-row:1/span 4}.em .box:last-child{grid-column:3;grid-row:1/span 4}
-@media (max-width:1100px){
- .em .top{grid-column:1/-1;grid-row:1}.em .weeks{grid-column:1/-1;grid-row:2}.em .wk{grid-column:1/-1;grid-row:3}
- .em .box:first-child{grid-column:1;grid-row:4}.em .box:last-child{grid-column:2;grid-row:4}
-}
-@media (max-width:640px){
- .stage{height:clamp(230px,calc(100svh - var(--hd) - 410px),430px)}
-}
-@media (max-width:640px) and (max-height:760px){
- :root{--pad:18px}
- h1{font-size:30px}h2{font-size:25px}.kick{font-size:21px}
- .prose p,.lede,.pane p,.dots li,details p,.steps3 p{font-size:14px}
- summary{font-size:17px;padding:8px 30px 8px 0}
- .check{min-height:38px}
- .portrait{width:32%}
-}
-
-.about h2{font-size:clamp(26px,min(3.8vw,4.8svh),50px)}
-@media (max-width:640px) and (max-height:880px){.em .top .prose,.em .tapnote,.em .wk{display:none}}
-@media (max-width:640px) and (max-height:700px){.desire .prose{display:none}.em .box{padding:12px 16px}.em .fit{margin-top:8px}.dlogo{font-size:38px}}
-@media (max-height:760px) and (min-width:641px){.about .prose p{margin-top:8px}.qs{margin-top:8px}}
-
-@media (min-width:641px) and (max-width:1024px){
- .hero h1{font-size:clamp(34px,5.2vw,50px)}
- .hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
- .stage{height:min(620px,calc(100svh - var(--hd) - 40px),110vw)}
- .stage .tina{left:50%;transform:translateX(-50%);height:86%}
- .stage .phx{right:-16%;height:66%}
-}
-
-/* ===== One section = one screen ===== */
-html{scroll-padding-top:var(--hd);scroll-snap-type:y proximity}
-main>section{min-height:calc(100svh - var(--hd));display:grid;align-content:center;scroll-snap-align:start}
-main>section>.in{width:100%}
-main>section.hero{align-content:end}
-.stage{height:min(900px,calc(100svh - var(--hd) - clamp(12px,3svh,48px) - 4px))}
-@media (max-width:640px){.stage{height:clamp(230px,calc(100svh - var(--hd) - 410px),430px)}}
-@media (min-width:641px) and (max-width:1024px){.stage{height:min(620px,calc(100svh - var(--hd) - 40px),110vw)}}
-
-@media (min-width:641px){.about .prose p{font-size:clamp(15px,1.95svh,18px)}.about .qs p{font-size:clamp(17px,2.5svh,22px)}}
-@media (min-width:641px) and (max-width:900px){.about h2{font-size:30px}.about .prose p{font-size:15px}.about .qs p{font-size:18px}.about .in{gap:24px}}
-.swipe{display:none;font:300 12px var(--sans);color:var(--soft);margin-top:6px;text-align:center}
 </style>
 </head>
 <body>
@@ -545,13 +346,12 @@ main>section.hero{align-content:end}
    </div>
    <div class="box">
     <h3>Is Emergence for you?</h3>
-    <p class="fit tapnote" style="min-height:0;color:var(--soft);margin-top:10px">Tap the ones that feel true.</p>
+    <p class="fit" style="min-height:0;color:var(--soft);margin-top:10px">Tap the ones that feel true.</p>
     <div class="checks" id="checks"></div>
     <p class="fit" id="fit" aria-live="polite">You don't need everything figured out. <em>Just be open to what could be different.</em></p>
     <a class="btn solid" href="#contact" style="width:100%;margin-top:8px">Book a complimentary conversation</a>
    </div>
   </div>
-  <p class="swipe">Swipe for more →</p>
  </div>
 </section>
 
@@ -654,10 +454,10 @@ $('checks').addEventListener('click',e=>{const b=e.target.closest('.check');if(!
  $('fit').innerHTML=n===0?fitDefault:n<2?`${n} of 4 feel true. <em>That's a beginning, and a conversation can help you see more clearly.</em>`:`${n} of 4 feel true. <em>Emergence may be a meaningful next step for you.</em>`});
 
 const D=[["Self-intimacy and body confidence","Reconnecting with your body and your sense of self."],["Emotional and physical connection","Making space for closeness and affection."],["Desire, pleasure, and sexual wellness","Exploring intimacy with awareness and openness."],["Intimacy through life's transitions","How each season of life changes connection."],["Conscious relationships","The choices and communication that help love last."]];
-$('themes').innerHTML=D.map(([q,a],i)=>`<details${i===0&&innerWidth>640?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('themes').innerHTML=D.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 const F=[["Is Emergence only for women?","No. Emerging Reclaimed welcomes men and women ready for meaningful change."],["Do I need to be going through a major transition?","No. What matters is your openness to change, whatever season you're in."],["What's the difference between Emerging Reclaimed and Emergence?","Emerging Reclaimed is Tina's brand and body of work. Emergence is the 24-week mentorship journey offered within it."],["What happens in the discovery conversation?","A complimentary, private chat with Tina to share where you are, ask questions, and see if Emergence is a good fit."],["How much does Emergence cost?","The investment is discussed privately during your discovery conversation."]];
-$('faqs').innerHTML=F.map(([q,a],i)=>`<details${i===0&&innerWidth>640?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('faqs').innerHTML=F.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 $('form').addEventListener('submit',e=>{e.preventDefault();const n=$('fName').value.trim(),m=$('fEmail').value.trim();const t=$('thanks');t.style.display='block';if(!n||!/.+@.+\..+/.test(m)){t.textContent='Please add your first name and a valid email.';return}t.textContent=`Thank you, ${n}. This is a preview, so nothing was sent yet.`;e.target.reset()});
 }
