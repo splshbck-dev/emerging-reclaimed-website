@@ -326,6 +326,26 @@ main .hero .stage .phx{height:78%}
  main .hero h1{font-size:clamp(40px,6.4vw,58px)}
  main .hero .copy{max-width:640px}
 }
+
+/* ===== Mobile menu ===== */
+.menu{display:none}
+@media(max-width:980px){
+ header .in{gap:10px}
+ .menu{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;padding:0}
+ .menu i{display:block;width:18px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .2s}
+ header.open .menu i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+ header.open .menu i:nth-child(2){opacity:0}
+ header.open .menu i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+ header nav{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;margin:0;padding:8px max(5vw,16px) 24px;background:#F2EDE0;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(74,7,18,.35);
+  opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+ header.open nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+ header nav a{font:italic 400 24px/1.2 var(--serif);color:var(--ink);padding:14px 2px;border-bottom:1px solid var(--line);min-height:44px}
+ header nav a:last-child{border-bottom:0}
+ header nav a:active,header nav a:hover{color:var(--gold)}
+}
+header .btn{white-space:nowrap}
+@media(max-width:360px){header .in{gap:8px}header .btn{padding:0 14px;font-size:13px}.logo b{font-size:17px}.logo span{font-size:23px}}
+@media(prefers-reduced-motion:reduce){header nav,.menu i{transition:none!important}}
 </style>
 </head>
 <body>
@@ -333,8 +353,9 @@ main .hero .stage .phx{height:78%}
 <header>
  <div class="in">
   <a class="logo" href="#top" aria-label="Emerging Reclaimed home"><b>EMERGING</b><span>Reclaimed</span></a>
-  <nav aria-label="Main"><a href="#about">About Tina</a><a href="#emergence">Emergence</a><a href="#desire">Desire Reclaimed</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+  <nav id="mainnav" aria-label="Main"><a href="#about">About Tina</a><a href="#emergence">Emergence</a><a href="#desire">Desire Reclaimed</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
   <a class="btn solid" href="#contact"><span class="lg">Book a conversation</span><span class="sm">Book a call</span></a>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><i></i><i></i><i></i></button>
  </div>
 </header>
 
@@ -560,6 +581,16 @@ $('faqs').innerHTML=F.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}<
 
 $('form').addEventListener('submit',e=>{e.preventDefault();const n=$('fName').value.trim(),m=$('fEmail').value.trim();const t=$('thanks');t.style.display='block';if(!n||!/.+@.+\..+/.test(m)){t.textContent='Please add your first name and a valid email.';return}t.textContent=`Thank you, ${n}. This is a preview, so nothing was sent yet.`;e.target.reset()});
 }
+</script>
+<script>
+(()=>{const hd=document.querySelector('header'),b=hd.querySelector('.menu'),nav=document.getElementById('mainnav');
+const set=o=>{hd.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};
+b.addEventListener('click',()=>set(!hd.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+hd.querySelector('.btn').addEventListener('click',()=>set(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){set(false);b.focus()}});
+document.addEventListener('click',e=>{if(!hd.contains(e.target))set(false)});
+addEventListener('resize',()=>{if(innerWidth>980)set(false)});})();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
